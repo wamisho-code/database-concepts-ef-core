@@ -1,0 +1,12 @@
+@host = https://localhost:7246
+
+### Query Normal View (Live Data)
+GET {{host}}/nview
+Accept: application/json
+
+### Query Materialized View (Cached Data)
+GET {{host}}/mview
+Accept: application/json
+
+### Refresh Materialized View
+POST {{host}}/rmview
